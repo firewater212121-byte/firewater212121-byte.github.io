@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://firewater212121-byte.github.io/en/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/about/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/abutown/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/accessibility/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/aguni/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/aichi/</loc></url>
@@ -14,6 +15,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/aka/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/akaiwa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/aki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/akifuchu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/akiota/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/akita/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/akitakata/</loc></url>
@@ -93,6 +95,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/fuji/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/fukui/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/fukuoka/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/fukuokacity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/fukushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/fukuyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/futagami/</loc></url>
@@ -108,6 +111,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/green/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/gunma/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hachijojima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/hagi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hagioshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hakatajima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hakodate/</loc></url>
@@ -128,10 +132,13 @@
   <url><loc>https://firewater212121-byte.github.io/en/higashikagawa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/higashimiyoshi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/highwaybus/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/hikari/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hiking/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/himeshima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/hirao/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hiroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/hofu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/hokkaido/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/holidays/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/honjima/</loc></url>
@@ -164,6 +171,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/itano/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/iwagijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/iwaishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/iwakuni/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/iwate/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/iyo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/izakaya/</loc></url>
@@ -182,6 +190,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/kamijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kamikamagari/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kamikatsu/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/kaminoseki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kamiyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kanagawa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kanazawa/</loc></url>
@@ -208,6 +217,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/kitagishima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kitahiroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kitajima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/kitakyushucity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kobe/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kochi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kohama/</loc></url>
@@ -221,6 +231,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/koyasan/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kozushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kudaka/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/kudamatsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kujima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kumakogen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kumamoto/</loc></url>
@@ -233,6 +244,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/kurima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kuroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kuroshio/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/kurume/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kusatsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kyoto/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/kyushu/</loc></url>
@@ -269,6 +281,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/mimasaka/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/minami/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/minamidaito/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/minecity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/minna/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/misaki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/mishima/</loc></url>
@@ -293,6 +306,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/muzukijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/nagano/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/nagasaki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/nagato/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/nagi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/nagoya/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/nahari/</loc></url>
@@ -333,6 +347,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/okunoshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/okushiri/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/omishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/omuta/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/onomichi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/onsen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/osaka/</loc></url>
@@ -380,6 +395,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/sanagochi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sanrio/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sanuki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/sanyoonoda/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sapporo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sashima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/satosho/</loc></url>
@@ -402,6 +418,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/shimanto/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shimantocho/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shimokamagari/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/shimonoseki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shinjo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shinkansen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shiraishijima/</loc></url>
@@ -415,6 +432,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/shopping/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shrines/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/shukubo/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/shunan/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sim/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/ski/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/sleeper/</loc></url>
@@ -434,6 +452,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/surfing/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/survival/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/susaki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/tabuse/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/tadotsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/takahashi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/takamatsu/</loc></url>
@@ -490,6 +509,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/tsuyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/types/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/typhoon/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/ube/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/uchiko/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/umaji/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/ushijima/</loc></url>
@@ -501,6 +521,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/viewpoints/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/wakayama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/wake/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/wakitown/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/weather/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/west/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/whalewatching/</loc></url>
@@ -511,8 +532,10 @@
   <url><loc>https://firewater212121-byte.github.io/en/yakushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yamagata/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yamaguchi/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/yamaguchicity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yamanashi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yamanote/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/en/yanai/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yasuda/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yawatahama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/en/yokohama/</loc></url>
@@ -527,6 +550,7 @@
   <url><loc>https://firewater212121-byte.github.io/en/zoos/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/about/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/abutown/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/accessibility/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/aguni/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/aichi/</loc></url>
@@ -539,6 +563,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/aka/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/akaiwa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/aki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/akifuchu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/akiota/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/akita/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/akitakata/</loc></url>
@@ -618,6 +643,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/fuji/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/fukui/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/fukuoka/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/fukuokacity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/fukushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/fukuyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/futagami/</loc></url>
@@ -633,6 +659,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/green/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/gunma/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hachijojima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/hagi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hagioshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hakatajima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hakodate/</loc></url>
@@ -653,10 +680,13 @@
   <url><loc>https://firewater212121-byte.github.io/zh/higashikagawa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/higashimiyoshi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/highwaybus/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/hikari/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hiking/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/himeshima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/hirao/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hiroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/hofu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/hokkaido/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/holidays/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/honjima/</loc></url>
@@ -689,6 +719,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/itano/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/iwagijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/iwaishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/iwakuni/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/iwate/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/iyo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/izakaya/</loc></url>
@@ -707,6 +738,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/kamijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kamikamagari/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kamikatsu/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/kaminoseki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kamiyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kanagawa/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kanazawa/</loc></url>
@@ -733,6 +765,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/kitagishima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kitahiroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kitajima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/kitakyushucity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kobe/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kochi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kohama/</loc></url>
@@ -746,6 +779,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/koyasan/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kozushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kudaka/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/kudamatsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kujima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kumakogen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kumamoto/</loc></url>
@@ -758,6 +792,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/kurima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kuroshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kuroshio/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/kurume/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kusatsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kyoto/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/kyushu/</loc></url>
@@ -794,6 +829,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/mimasaka/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/minami/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/minamidaito/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/minecity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/minna/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/misaki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/mishima/</loc></url>
@@ -818,6 +854,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/muzukijima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/nagano/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/nagasaki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/nagato/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/nagi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/nagoya/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/nahari/</loc></url>
@@ -858,6 +895,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/okunoshima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/okushiri/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/omishima/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/omuta/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/onomichi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/onsen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/osaka/</loc></url>
@@ -905,6 +943,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/sanagochi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sanrio/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sanuki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/sanyoonoda/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sapporo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sashima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/satosho/</loc></url>
@@ -927,6 +966,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/shimanto/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shimantocho/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shimokamagari/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/shimonoseki/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shinjo/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shinkansen/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shiraishijima/</loc></url>
@@ -940,6 +980,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/shopping/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shrines/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/shukubo/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/shunan/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sim/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/ski/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/sleeper/</loc></url>
@@ -959,6 +1000,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/surfing/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/survival/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/susaki/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/tabuse/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/tadotsu/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/takahashi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/takamatsu/</loc></url>
@@ -1015,6 +1057,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/tsuyama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/types/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/typhoon/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/ube/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/uchiko/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/umaji/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/ushijima/</loc></url>
@@ -1026,6 +1069,7 @@
   <url><loc>https://firewater212121-byte.github.io/zh/viewpoints/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/wakayama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/wake/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/wakitown/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/weather/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/west/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/whalewatching/</loc></url>
@@ -1036,8 +1080,10 @@
   <url><loc>https://firewater212121-byte.github.io/zh/yakushima/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yamagata/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yamaguchi/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/yamaguchicity/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yamanashi/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yamanote/</loc></url>
+  <url><loc>https://firewater212121-byte.github.io/zh/yanai/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yasuda/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yawatahama/</loc></url>
   <url><loc>https://firewater212121-byte.github.io/zh/yokohama/</loc></url>

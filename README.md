@@ -1,7 +1,7 @@
 # Tokyo Transport Guide — 公開網站
 
 已上線（2026-12-15）：https://firewater212121-byte.github.io/（免費 GitHub Pages）。
-`/en/`、`/zh/` 雙語（2026-12-21 檢查：每語 524 個目錄（521 頁指南＋3 頁信任頁）），另有 sitemap、robots、404。
+`/en/`、`/zh/` 雙語（2026-12-22 檢查：每語 547 個目錄（544 頁指南＋3 頁信任頁）），另有 sitemap、robots、404。
 賺錢未開始：聯盟／AdSense 位置仍係佔位註解，冇廣告代碼，冇收入。
 
 ## 未完成（要用戶決定／提供）
